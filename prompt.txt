@@ -1,0 +1,1 @@
+Scout found the free make.fun bounty "One Sentence: The Lie You Tell Yourself Every Morning"; standing rule to work all free bounties. Build a fresh entry from scratch: one single sentence of at most 240 characters, the small lie you tell yourself every morning, written by main.py to /output/entry.txt.
